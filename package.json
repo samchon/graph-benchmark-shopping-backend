@@ -82,7 +82,7 @@
     "@nestia/editor": "^11.0.1",
     "@nestia/fetcher": "12.0.0-dev.20260521.6",
     "@nestia/sdk": "12.0.0-dev.20260521.6",
-    "@nestjs/common": "^11.1.12",
+    "@nestjs/common": "^11.1.28",
     "@nestjs/core": "^11.1.12",
     "@nestjs/platform-fastify": "^11.1.12",
     "@prisma/adapter-pg": "^7.3.0",
