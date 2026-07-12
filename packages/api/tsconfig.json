@@ -1,0 +1,16 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "removeComments": false,
+    "declaration": true,
+    "outDir": "lib",
+    "lib": [
+      "DOM",
+      "ES2019",
+    ],
+    "types": ["node"],
+    "rootDir": "../../src/api",
+  },
+  "include": ["../../src/api"],
+  "exclude": ["node_modules"],
+}
